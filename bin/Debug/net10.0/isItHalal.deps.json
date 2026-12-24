@@ -1,0 +1,137 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "isItHalal/1.0.0": {
+        "dependencies": {
+          "ZXing.Net": "0.16.11",
+          "ZXing.Net.Bindings.SkiaSharp": "0.16.25"
+        },
+        "runtime": {
+          "isItHalal.dll": {}
+        }
+      },
+      "SkiaSharp/4.154.0": {
+        "dependencies": {
+          "SkiaSharp.NativeAssets.Win32": "4.154.0",
+          "SkiaSharp.NativeAssets.macOS": "4.154.0"
+        },
+        "runtime": {
+          "lib/net10.0/SkiaSharp.dll": {
+            "assemblyVersion": "4.154.0.0",
+            "fileVersion": "4.154.0.0"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.macOS/4.154.0": {
+        "runtimeTargets": {
+          "runtimes/osx/native/libSkiaSharp.dylib": {
+            "rid": "osx",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.Win32/4.154.0": {
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/libSkiaSharp.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm64/native/libSkiaSharp.pdb": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/libSkiaSharp.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/libSkiaSharp.pdb": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/libSkiaSharp.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/libSkiaSharp.pdb": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "ZXing.Net/0.16.11": {
+        "runtime": {
+          "lib/net9.0/zxing.dll": {
+            "assemblyVersion": "0.16.11.0",
+            "fileVersion": "0.16.11.0"
+          }
+        }
+      },
+      "ZXing.Net.Bindings.SkiaSharp/0.16.25": {
+        "dependencies": {
+          "SkiaSharp": "4.154.0",
+          "ZXing.Net": "0.16.11"
+        },
+        "runtime": {
+          "lib/net10.0/ZXing.SkiaSharp.dll": {
+            "assemblyVersion": "0.16.25.0",
+            "fileVersion": "0.16.25.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "isItHalal/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SkiaSharp/4.154.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-R3BuszJ3tUFmni37nZIRawXL0yx+XHyx7xi1716/0TybuEQFhnBx48Ig3rFpeVFQVytpGpJZZ+NLW9d9UPG7EA==",
+      "path": "skiasharp/4.154.0",
+      "hashPath": "skiasharp.4.154.0.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.macOS/4.154.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-GgYL4ML3HT4CW33oXMHdp7BSRU87bPUfWBXdYgNduGlt4GAbAM/3eXcjjUdilS0H1r2R5iBhwvExCfSYGwFKlw==",
+      "path": "skiasharp.nativeassets.macos/4.154.0",
+      "hashPath": "skiasharp.nativeassets.macos.4.154.0.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.Win32/4.154.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-GXgoY77GCXdPcveNAmy8o3gVit8sp6YtnI88h5camLPfihjulwJUajZXKhgVuZ8RhuwSTgfyt/00Dx8HRUSeAA==",
+      "path": "skiasharp.nativeassets.win32/4.154.0",
+      "hashPath": "skiasharp.nativeassets.win32.4.154.0.nupkg.sha512"
+    },
+    "ZXing.Net/0.16.11": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OZfAVu88hl87BffQ+rlWCj/vLvAhhCK4QnFaoveeF/MY8SjHNSYBQ3qyUEWlPKNgBQGh1syXhCDg10vUnCsqkg==",
+      "path": "zxing.net/0.16.11",
+      "hashPath": "zxing.net.0.16.11.nupkg.sha512"
+    },
+    "ZXing.Net.Bindings.SkiaSharp/0.16.25": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MLZA5EFor523RMk/+q2f8pfflceOoPoIZ5iLGBFAXHCnHyEsiV9JXtIrLLCIk/wK9pW2hlU5FR2yiNUUrqGdYQ==",
+      "path": "zxing.net.bindings.skiasharp/0.16.25",
+      "hashPath": "zxing.net.bindings.skiasharp.0.16.25.nupkg.sha512"
+    }
+  }
+}
