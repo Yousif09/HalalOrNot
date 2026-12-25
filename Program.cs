@@ -18,7 +18,7 @@ class Program
         var reader = new BarcodeReader();
         
         // loading the bitmap:
-        var barcodeBitMap = SKBitmap.Decode("barcodes/noodles.png");
+        var barcodeBitMap = SKBitmap.Decode("barcodes/mayo.png");
         
         // detecting and decoding the barcode inside the bitmap: 
         var result = reader.Decode(barcodeBitMap);
@@ -36,7 +36,7 @@ class Program
             // MAKING API CALL TO THE OPENFOODFACTS DATABASE:
             
             var client = new RestClient("https://world.openfoodfacts.org"); 
-            var request = new RestRequest($"https://world.openfoodfacts.net/api/v2/product/{barcode}", Method.Get);
+            var request = new RestRequest($"https://world.openfoodfacts.net/api/v2/product/{barcode}?fields=product_name,ingredients_text_ja", Method.Get);
             request.OnBeforeDeserialization = resp => { resp.ContentType = "application/json"; };
             var queryResult = client.Execute(request);
             Console.WriteLine(queryResult.Content); 
