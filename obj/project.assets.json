@@ -2,6 +2,19 @@
   "version": 4,
   "targets": {
     "net10.0": {
+      "RestSharp/114.1.0": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/RestSharp.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/RestSharp.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "SkiaSharp/4.154.0": {
         "type": "package",
         "dependencies": {
@@ -102,6 +115,31 @@
     }
   },
   "libraries": {
+    "RestSharp/114.1.0": {
+      "sha512": "QXpO6o0lKmbzBPhLZ1nBiZj9Vdb/3qRTyo0s0Vllm9HRLzpD2X+I9tkhGE4WWno6WyUkRsVP1jnyvDyQ5SakGg==",
+      "type": "package",
+      "path": "restsharp/114.1.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "lib/net10.0/RestSharp.dll",
+        "lib/net10.0/RestSharp.xml",
+        "lib/net471/RestSharp.dll",
+        "lib/net471/RestSharp.xml",
+        "lib/net48/RestSharp.dll",
+        "lib/net48/RestSharp.xml",
+        "lib/net8.0/RestSharp.dll",
+        "lib/net8.0/RestSharp.xml",
+        "lib/net9.0/RestSharp.dll",
+        "lib/net9.0/RestSharp.xml",
+        "lib/netstandard2.0/RestSharp.dll",
+        "lib/netstandard2.0/RestSharp.xml",
+        "restsharp.114.1.0.nupkg.sha512",
+        "restsharp.nuspec",
+        "restsharp.png"
+      ]
+    },
     "SkiaSharp/4.154.0": {
       "sha512": "R3BuszJ3tUFmni37nZIRawXL0yx+XHyx7xi1716/0TybuEQFhnBx48Ig3rFpeVFQVytpGpJZZ+NLW9d9UPG7EA==",
       "type": "package",
@@ -416,6 +454,7 @@
   },
   "projectFileDependencyGroups": {
     "net10.0": [
+      "RestSharp >= 114.1.0",
       "ZXing.Net >= 0.16.11",
       "ZXing.Net.Bindings.SkiaSharp >= 0.16.25"
     ]
@@ -465,6 +504,10 @@
         "framework": "net10.0",
         "targetAlias": "net10.0",
         "dependencies": {
+          "RestSharp": {
+            "target": "Package",
+            "version": "[114.1.0, )"
+          },
           "ZXing.Net": {
             "target": "Package",
             "version": "[0.16.11, )"

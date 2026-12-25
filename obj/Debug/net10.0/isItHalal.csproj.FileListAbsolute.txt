@@ -24,3 +24,4 @@
 /Users/yousif/Desktop/Projects/isItHalal/bin/Debug/net10.0/runtimes/win-x86/native/libSkiaSharp.pdb
 /Users/yousif/Desktop/Projects/isItHalal/obj/Debug/net10.0/isItHalal.csproj.AssemblyReference.cache
 /Users/yousif/Desktop/Projects/isItHalal/obj/Debug/net10.0/isItHalal.csproj.Up2Date
+/Users/yousif/Desktop/Projects/isItHalal/bin/Debug/net10.0/RestSharp.dll

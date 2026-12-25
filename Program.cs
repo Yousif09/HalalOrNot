@@ -1,8 +1,12 @@
 ﻿using System.Drawing;
 using System.Net.Mime;
+using RestSharp; 
+using RestSharp.Authenticators;
 using SkiaSharp;
 using ZXing;
 using ZXing.SkiaSharp;
+
+
 
 class Program
 {
@@ -20,18 +24,38 @@ class Program
         var result = reader.Decode(barcodeBitMap);
 
 
+
+        
+        // storing the actual barcode result and then making an API CALL: 
         if (result != null)
         {
             Console.WriteLine(result.BarcodeFormat.ToString());
-            Console.WriteLine(result.Text); 
+            var barcode = result.Text;
+            Console.WriteLine(barcode);
+            
+            // MAKING API CALL TO THE OPENFOODFACTS DATABASE:
+            
+            var client = new RestClient("https://world.openfoodfacts.org"); 
+            var request = new RestRequest($"https://world.openfoodfacts.net/api/v2/product/{barcode}", Method.Get);
+            request.OnBeforeDeserialization = resp => { resp.ContentType = "application/json"; };
+            var queryResult = client.Execute(request);
+            Console.WriteLine(queryResult.Content); 
+            
+            //var response = client.Execute(request); 
+            
+            
+
         }
         else
         {
-            Console.WriteLine("No barcode found or Failed."); 
+            Console.WriteLine("No barcode found or Failed to read. "); 
         }
-    
+        
+        
+      
+
     }
-
-
+    
+    
    
 }
