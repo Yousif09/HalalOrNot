@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "ZlVCJ703leM=",
+  "dgSpecHash": "0L34QFcy1pA=",
   "success": true,
   "projectFilePath": "/Users/yousif/Desktop/Projects/isItHalal/isItHalal.csproj",
   "expectedPackageFiles": [
+    "/Users/yousif/.nuget/packages/newtonsoft.json/13.0.4/newtonsoft.json.13.0.4.nupkg.sha512",
     "/Users/yousif/.nuget/packages/restsharp/114.1.0/restsharp.114.1.0.nupkg.sha512",
     "/Users/yousif/.nuget/packages/skiasharp/4.154.0/skiasharp.4.154.0.nupkg.sha512",
     "/Users/yousif/.nuget/packages/skiasharp.nativeassets.macos/4.154.0/skiasharp.nativeassets.macos.4.154.0.nupkg.sha512",

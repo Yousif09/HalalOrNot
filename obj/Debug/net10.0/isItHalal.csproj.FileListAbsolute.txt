@@ -25,3 +25,4 @@
 /Users/yousif/Desktop/Projects/isItHalal/obj/Debug/net10.0/isItHalal.csproj.AssemblyReference.cache
 /Users/yousif/Desktop/Projects/isItHalal/obj/Debug/net10.0/isItHalal.csproj.Up2Date
 /Users/yousif/Desktop/Projects/isItHalal/bin/Debug/net10.0/RestSharp.dll
+/Users/yousif/Desktop/Projects/isItHalal/bin/Debug/net10.0/Newtonsoft.Json.dll
