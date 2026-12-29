@@ -207,9 +207,6 @@
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/icudt_EFIGS.tptq2av103.dat
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/icudt_no_CJK.lfu7j35m59.dat
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/Microsoft.DotNet.HotReload.WebAssembly.Browser.j1dcxu539j.wasm
-/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/HalalOrNot.r0n1olb5m8.wasm
-/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/HalalOrNot.8wi5xdbbqb.pdb
-/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/dotnet.a854kqid4o.js
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/blazor.webassembly.w3qd1tpl0e.js.gz
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/Microsoft.AspNetCore.Authorization.286cdd0mnj.wasm.gz
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/Microsoft.AspNetCore.Components.o6y2k6vgc3.wasm.gz
@@ -418,9 +415,6 @@
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/icudt_EFIGS.tptq2av103.dat.gz
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/icudt_no_CJK.lfu7j35m59.dat.gz
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/Microsoft.DotNet.HotReload.WebAssembly.Browser.j1dcxu539j.wasm.gz
-/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/HalalOrNot.r0n1olb5m8.wasm.gz
-/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/HalalOrNot.8wi5xdbbqb.pdb.gz
-/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/dotnet.a854kqid4o.js.gz
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/HalalOrNot.staticwebassets.runtime.json
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/HalalOrNot.staticwebassets.endpoints.json
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/HalalOrNot.dll
@@ -1111,10 +1105,6 @@
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/compressed/oghcxob22u-{0}-tptq2av103-tptq2av103.gz
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/compressed/6aw84x92oe-{0}-lfu7j35m59-lfu7j35m59.gz
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/compressed/qa2xbte05e-{0}-j1dcxu539j-j1dcxu539j.gz
-/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/compressed/sqvfr50h9u-{0}-r0n1olb5m8-r0n1olb5m8.gz
-/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/compressed/tzk2t7fvtk-{0}-8wi5xdbbqb-8wi5xdbbqb.gz
-/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/compressed/wqtftyfj3j-{0}-a854kqid4o-a854kqid4o.gz
-/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/compressed/hicngabx95-{0}-3fu4p1x1wg-3fu4p1x1wg.gz
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/staticwebassets.build.json
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/staticwebassets.build.json.cache
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/staticwebassets.development.json
@@ -1125,3 +1115,15 @@
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/refint/HalalOrNot.dll
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/HalalOrNot.pdb
 /Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/ref/HalalOrNot.dll
+/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/HalalOrNot.xac4zywwru.wasm
+/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/HalalOrNot.ch8cid342u.pdb
+/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/dotnet.yqn2tbx0ik.js
+/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/HalalOrNot.xac4zywwru.wasm.gz
+/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/HalalOrNot.ch8cid342u.pdb.gz
+/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/Debug/net10.0/wwwroot/_framework/dotnet.yqn2tbx0ik.js.gz
+/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/staticwebassets/htmlassetplaceholders/build/0dczfupewo.html
+/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/compressed/sqvfr50h9u-{0}-xac4zywwru-xac4zywwru.gz
+/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/compressed/tzk2t7fvtk-{0}-ch8cid342u-ch8cid342u.gz
+/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/compressed/wqtftyfj3j-{0}-yqn2tbx0ik-yqn2tbx0ik.gz
+/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/compressed/tdpwfb53dn-{0}-at47jnbnjb-at47jnbnjb.gz
+/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/obj/Debug/net10.0/compressed/hicngabx95-{0}-c6857tq86w-c6857tq86w.gz
