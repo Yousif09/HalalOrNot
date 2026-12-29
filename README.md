@@ -1,4 +1,4 @@
-
+view it here: https://yousif09.github.io/HalalOrNot/
 
 Barcode reader for products in japanese that determines if something is halal or not. Implemented in C# and uses the EAN_13 barcode identifier.
 

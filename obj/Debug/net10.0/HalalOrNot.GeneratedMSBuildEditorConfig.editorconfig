@@ -37,10 +37,6 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvSG9tZS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/Pages/NotFound.razor]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTm90Rm91bmQucmF6b3I=
-build_metadata.AdditionalFiles.CssScope = 
-
 [/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/_Imports.razor]
 build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
@@ -48,7 +44,3 @@ build_metadata.AdditionalFiles.CssScope =
 [/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/Layout/MainLayout.razor]
 build_metadata.AdditionalFiles.TargetPath = TGF5b3V0L01haW5MYXlvdXQucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = b-8i8v1pi14v
-
-[/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/Layout/NavMenu.razor]
-build_metadata.AdditionalFiles.TargetPath = TGF5b3V0L05hdk1lbnUucmF6b3I=
-build_metadata.AdditionalFiles.CssScope = b-4oboqvpb63

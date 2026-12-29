@@ -5,7 +5,7 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
   "mainAssemblyName": "HalalOrNot",
   "applicationEnvironment": "Development",
   "resources": {
-    "hash": "sha256-F8XjRmnL8GEakXsdL06PeGzQtL+mWaoIxiYau/JoI6s=",
+    "hash": "sha256-q2a4q3ns2L5da43IYAWxxJdpx/M1XH2TZ9NnEYbKJps=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.vzj2a6aakt.js"
@@ -1242,16 +1242,16 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "HalalOrNot.wasm",
-        "name": "HalalOrNot.6hv22wefhd.wasm",
-        "hash": "sha256-2m0HlQB/7Ys66bMe7bfb8BDNlTksD15riZNK+CwT3GQ=",
+        "name": "HalalOrNot.3of5nsm7qd.wasm",
+        "hash": "sha256-bZqXQ56svpatoDQkw2v66GgzzT7yBFEJfzaHq7J8qyo=",
         "cache": "force-cache"
       }
     ],
     "pdb": [
       {
         "virtualPath": "HalalOrNot.pdb",
-        "name": "HalalOrNot.7kf7dzpevv.pdb",
-        "hash": "sha256-eQxuBbiCmkG2DEJCH4wk5CZYreSLCxWjB3LaCzsP8yE=",
+        "name": "HalalOrNot.j6l9ck03rj.pdb",
+        "hash": "sha256-hRAvIbtMkq6C5ht99tI6z8X3Yy9NI5BgYpYxfPAfuLQ=",
         "cache": "force-cache"
       }
     ],
