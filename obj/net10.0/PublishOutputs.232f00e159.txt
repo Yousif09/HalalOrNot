@@ -1,0 +1,4 @@
+/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/net10.0/publish/wwwroot/index.html
+/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/net10.0/publish/HalalOrNot.runtimeconfig.json
+/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/net10.0/publish/dotnet.js
+/Users/yousif/Desktop/Projects/HalalOrNot/HalalOrNot/bin/net10.0/publish/web.config
