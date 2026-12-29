@@ -1,3 +1,5 @@
+
+
 Barcode reader for products in japanese that determines if something is halal or not. Implemented in C# and uses the EAN_13 barcode identifier.
 
 This project heavily relies on the ZXing.Net project which is an open source barcode reader. 
