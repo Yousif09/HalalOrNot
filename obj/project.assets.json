@@ -520,7 +520,7 @@
           "build/Microsoft.NET.ILLink.Tasks.props": {}
         }
       },
-      "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.11": {
+      "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.16": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.Sdk.WebAssembly.Pack.props": {},
@@ -585,6 +585,19 @@
           }
         }
       },
+      "SkiaSharp.NativeAssets.WebAssembly/4.159.0": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/_._": {}
+        },
+        "runtime": {
+          "lib/net10.0/_._": {}
+        },
+        "build": {
+          "buildTransitive/netstandard1.0/SkiaSharp.NativeAssets.WebAssembly.props": {},
+          "buildTransitive/netstandard1.0/SkiaSharp.NativeAssets.WebAssembly.targets": {}
+        }
+      },
       "SkiaSharp.NativeAssets.Win32/4.159.0": {
         "type": "package",
         "compile": {
@@ -618,6 +631,30 @@
             "assetType": "native",
             "rid": "win-x86"
           }
+        }
+      },
+      "SkiaSharp.Views.Blazor/4.159.0": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.Web": "10.0.0",
+          "SkiaSharp": "4.159.0",
+          "SkiaSharp.NativeAssets.WebAssembly": "4.159.0"
+        },
+        "compile": {
+          "lib/net10.0/SkiaSharp.Views.Blazor.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/SkiaSharp.Views.Blazor.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "build": {
+          "buildTransitive/SkiaSharp.Views.Blazor.props": {}
+        },
+        "buildMultiTargeting": {
+          "buildMultiTargeting/SkiaSharp.Views.Blazor.props": {}
         }
       },
       "ZXing.Net/0.16.11": {
@@ -1170,7 +1207,7 @@
           "build/Microsoft.NET.ILLink.Tasks.props": {}
         }
       },
-      "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.11": {
+      "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.16": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.Sdk.WebAssembly.Pack.props": {},
@@ -1229,6 +1266,19 @@
           "lib/net10.0/_._": {}
         }
       },
+      "SkiaSharp.NativeAssets.WebAssembly/4.159.0": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/_._": {}
+        },
+        "runtime": {
+          "lib/net10.0/_._": {}
+        },
+        "build": {
+          "buildTransitive/netstandard1.0/SkiaSharp.NativeAssets.WebAssembly.props": {},
+          "buildTransitive/netstandard1.0/SkiaSharp.NativeAssets.WebAssembly.targets": {}
+        }
+      },
       "SkiaSharp.NativeAssets.Win32/4.159.0": {
         "type": "package",
         "compile": {
@@ -1236,6 +1286,30 @@
         },
         "runtime": {
           "lib/net10.0/_._": {}
+        }
+      },
+      "SkiaSharp.Views.Blazor/4.159.0": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.Web": "10.0.0",
+          "SkiaSharp": "4.159.0",
+          "SkiaSharp.NativeAssets.WebAssembly": "4.159.0"
+        },
+        "compile": {
+          "lib/net10.0/SkiaSharp.Views.Blazor.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/SkiaSharp.Views.Blazor.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "build": {
+          "buildTransitive/SkiaSharp.Views.Blazor.props": {}
+        },
+        "buildMultiTargeting": {
+          "buildMultiTargeting/SkiaSharp.Views.Blazor.props": {}
         }
       },
       "ZXing.Net/0.16.11": {
@@ -2248,10 +2322,10 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.11": {
-      "sha512": "qTQsflEOjG1xG8FCfQJZbVd7DErJdKqKoW4gxH1HlgGQ5IBBloehLvXhMhzYqogYyajU7YEUKZvJ4n/vA7sAmQ==",
+    "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.16": {
+      "sha512": "QY47bo6iO3kJJ5ZW56IHU1AcvCwtbnfde+6S47FsM5EZpYzE45gVrz8lYigr4Ra/T8NF0XaxrdJTc3jOVapWeQ==",
       "type": "package",
-      "path": "microsoft.net.sdk.webassembly.pack/10.0.11",
+      "path": "microsoft.net.sdk.webassembly.pack/10.0.16",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
@@ -2281,7 +2355,7 @@
         "build/Microsoft.NET.Sdk.WebAssembly.Pack.targets",
         "build/Wasm.web.config",
         "build/browser.runtimeconfig.template.json",
-        "microsoft.net.sdk.webassembly.pack.10.0.11.nupkg.sha512",
+        "microsoft.net.sdk.webassembly.pack.10.0.16.nupkg.sha512",
         "microsoft.net.sdk.webassembly.pack.nuspec",
         "tools/net10.0/Microsoft.NET.Sdk.WebAssembly.Pack.Tasks.dll",
         "tools/net10.0/Microsoft.NET.WebAssembly.Webcil.dll",
@@ -2489,6 +2563,55 @@
         "skiasharp.nativeassets.macos.nuspec"
       ]
     },
+    "SkiaSharp.NativeAssets.WebAssembly/4.159.0": {
+      "sha512": "9mBJubXKZqHvghw295keWJ0TyjT7Y99iYGirAq3zlOHwbS+alfx6oNBhPoO1hv9PGEtkACGNzVrPJKD/bJpkoA==",
+      "type": "package",
+      "path": "skiasharp.nativeassets.webassembly/4.159.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.txt",
+        "README.md",
+        "THIRD-PARTY-NOTICES.txt",
+        "buildTransitive/netstandard1.0/SkiaSharp.NativeAssets.WebAssembly.props",
+        "buildTransitive/netstandard1.0/SkiaSharp.NativeAssets.WebAssembly.targets",
+        "buildTransitive/netstandard1.0/emdawnwebgpu_pkg/README.md",
+        "buildTransitive/netstandard1.0/emdawnwebgpu_pkg/VERSION.txt",
+        "buildTransitive/netstandard1.0/emdawnwebgpu_pkg/emdawnwebgpu.port.py",
+        "buildTransitive/netstandard1.0/emdawnwebgpu_pkg/webgpu/include/webgpu/webgpu.h",
+        "buildTransitive/netstandard1.0/emdawnwebgpu_pkg/webgpu/include/webgpu/webgpu_glfw.h",
+        "buildTransitive/netstandard1.0/emdawnwebgpu_pkg/webgpu/src/LICENSE",
+        "buildTransitive/netstandard1.0/emdawnwebgpu_pkg/webgpu/src/library_webgpu.js",
+        "buildTransitive/netstandard1.0/emdawnwebgpu_pkg/webgpu/src/library_webgpu_enum_tables.js",
+        "buildTransitive/netstandard1.0/emdawnwebgpu_pkg/webgpu/src/library_webgpu_generated_sig_info.js",
+        "buildTransitive/netstandard1.0/emdawnwebgpu_pkg/webgpu/src/library_webgpu_generated_struct_info.js",
+        "buildTransitive/netstandard1.0/emdawnwebgpu_pkg/webgpu/src/webgpu-externs.js",
+        "buildTransitive/netstandard1.0/emdawnwebgpu_pkg/webgpu/src/webgpu.cpp",
+        "buildTransitive/netstandard1.0/emdawnwebgpu_pkg/webgpu_cpp/LICENSE",
+        "buildTransitive/netstandard1.0/emdawnwebgpu_pkg/webgpu_cpp/include/dawn/webgpu_cpp_print.h",
+        "buildTransitive/netstandard1.0/emdawnwebgpu_pkg/webgpu_cpp/include/webgpu/webgpu_cpp.h",
+        "buildTransitive/netstandard1.0/emdawnwebgpu_pkg/webgpu_cpp/include/webgpu/webgpu_cpp_chained_struct.h",
+        "buildTransitive/netstandard1.0/emdawnwebgpu_pkg/webgpu_cpp/include/webgpu/webgpu_enum_class_bitmasks.h",
+        "buildTransitive/netstandard1.0/libSkiaSharp.a/3.1.56/mt,simd/libSkiaSharp.a",
+        "buildTransitive/netstandard1.0/libSkiaSharp.a/3.1.56/mt/libSkiaSharp.a",
+        "buildTransitive/netstandard1.0/libSkiaSharp.a/3.1.56/st,simd/libSkiaSharp.a",
+        "buildTransitive/netstandard1.0/libSkiaSharp.a/3.1.56/st/libSkiaSharp.a",
+        "buildTransitive/netstandard1.0/libSkiaSharp.a/6.0.2/mt,simd/libSkiaSharp.a",
+        "buildTransitive/netstandard1.0/libSkiaSharp.a/6.0.2/mt/libSkiaSharp.a",
+        "buildTransitive/netstandard1.0/libSkiaSharp.a/6.0.2/st,simd/libSkiaSharp.a",
+        "buildTransitive/netstandard1.0/libSkiaSharp.a/6.0.2/st/libSkiaSharp.a",
+        "icon.png",
+        "lib/net10.0/_._",
+        "lib/net462/_._",
+        "lib/net48/_._",
+        "lib/net6.0/_._",
+        "lib/net9.0/_._",
+        "lib/netstandard2.0/_._",
+        "lib/netstandard2.1/_._",
+        "skiasharp.nativeassets.webassembly.4.159.0.nupkg.sha512",
+        "skiasharp.nativeassets.webassembly.nuspec"
+      ]
+    },
     "SkiaSharp.NativeAssets.Win32/4.159.0": {
       "sha512": "CaXGpYyLv7z3NDnZXmT2p+NeDJXFhjmcunNH9Q0rYS98iRYF2cNNK44YoF63oVYarFSNJzIPE+IyobGHG3TzsA==",
       "type": "package",
@@ -2521,6 +2644,42 @@
         "runtimes/win-x86/native/libSkiaSharp.pdb",
         "skiasharp.nativeassets.win32.4.159.0.nupkg.sha512",
         "skiasharp.nativeassets.win32.nuspec"
+      ]
+    },
+    "SkiaSharp.Views.Blazor/4.159.0": {
+      "sha512": "8tv9lM7l9lxZinA0+2sE+sxqWldBVrHkmoEAH0eWahfVSCbryE+9vPWhV4RAfk+u3CPaeUYD73EwVjARMYXt6w==",
+      "type": "package",
+      "path": "skiasharp.views.blazor/4.159.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.txt",
+        "README.md",
+        "build/Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+        "build/Microsoft.AspNetCore.StaticWebAssets.props",
+        "build/SkiaSharp.Views.Blazor.props",
+        "build/SkiaSharpInterop.js",
+        "build/msbuild.build.SkiaSharp.Views.Blazor.props",
+        "buildMultiTargeting/SkiaSharp.Views.Blazor.props",
+        "buildTransitive/SkiaSharp.Views.Blazor.props",
+        "icon.png",
+        "lib/net10.0/SkiaSharp.Views.Blazor.dll",
+        "lib/net10.0/SkiaSharp.Views.Blazor.pdb",
+        "lib/net10.0/SkiaSharp.Views.Blazor.xml",
+        "lib/net6.0/SkiaSharp.Views.Blazor.dll",
+        "lib/net6.0/SkiaSharp.Views.Blazor.pdb",
+        "lib/net6.0/SkiaSharp.Views.Blazor.xml",
+        "lib/net9.0/SkiaSharp.Views.Blazor.dll",
+        "lib/net9.0/SkiaSharp.Views.Blazor.pdb",
+        "lib/net9.0/SkiaSharp.Views.Blazor.xml",
+        "skiasharp.views.blazor.4.159.0.nupkg.sha512",
+        "skiasharp.views.blazor.nuspec",
+        "staticwebassets/DpiWatcher.js",
+        "staticwebassets/DpiWatcher.js.map",
+        "staticwebassets/SKHtmlCanvas.js",
+        "staticwebassets/SKHtmlCanvas.js.map",
+        "staticwebassets/SizeWatcher.js",
+        "staticwebassets/SizeWatcher.js.map"
       ]
     },
     "ZXing.Net/0.16.11": {
@@ -2652,10 +2811,11 @@
       "Microsoft.AspNetCore.Components.WebAssembly >= 10.0.11",
       "Microsoft.AspNetCore.Components.WebAssembly.DevServer >= 10.0.11",
       "Microsoft.NET.ILLink.Tasks >= 10.0.11",
-      "Microsoft.NET.Sdk.WebAssembly.Pack >= 10.0.11",
+      "Microsoft.NET.Sdk.WebAssembly.Pack >= 10.0.16",
       "Newtonsoft.Json >= 13.0.4",
       "RestSharp >= 114.1.0",
       "SkiaSharp >= 4.159.0",
+      "SkiaSharp.Views.Blazor >= 4.159.0",
       "ZXing.Net >= 0.16.11",
       "ZXing.Net.Bindings.SkiaSharp >= 0.16.25"
     ]
@@ -2679,6 +2839,7 @@
         "net10.0"
       ],
       "sources": {
+        "/usr/local/share/dotnet/library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -2729,7 +2890,7 @@
           "Microsoft.NET.Sdk.WebAssembly.Pack": {
             "suppressParent": "All",
             "target": "Package",
-            "version": "[10.0.11, )",
+            "version": "[10.0.16, )",
             "autoReferenced": true
           },
           "Newtonsoft.Json": {
@@ -2741,6 +2902,10 @@
             "version": "[114.1.0, )"
           },
           "SkiaSharp": {
+            "target": "Package",
+            "version": "[4.159.0, )"
+          },
+          "SkiaSharp.Views.Blazor": {
             "target": "Package",
             "version": "[4.159.0, )"
           },
@@ -2766,8 +2931,8 @@
         "warn": true,
         "downloadDependencies": [
           {
-            "name": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
-            "version": "[10.0.11, 10.0.11]"
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[10.0.16, 10.0.16]"
           }
         ],
         "frameworkReferences": {

@@ -13,6 +13,7 @@
         <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
         <PackageReference Include="RestSharp" Version="114.1.0" />
         <PackageReference Include="SkiaSharp" Version="4.159.0" />
+        <PackageReference Include="SkiaSharp.Views.Blazor" Version="4.159.0" />
         <PackageReference Include="ZXing.Net" Version="0.16.11" />
         <PackageReference Include="ZXing.Net.Bindings.SkiaSharp" Version="0.16.25" />
     </ItemGroup>

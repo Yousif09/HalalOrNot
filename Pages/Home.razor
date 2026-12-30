@@ -40,7 +40,7 @@
 
     private HalalStatus? status; 
     // need some way to interact with the barcode reader and send it to that. 
-    private async void LoadFiles(InputFileChangeEventArgs e)
+    private async Task LoadFiles(InputFileChangeEventArgs e)
     {
 
         status = null;
