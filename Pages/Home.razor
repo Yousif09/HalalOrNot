@@ -1,20 +1,158 @@
 ﻿@page "/"
+@inject HttpClient Http 
+@using System.Text.Json.Serialization;
+@using Microsoft.AspNetCore.Components.Web;
+@using Microsoft.AspNetCore.Components.WebAssembly.Hosting;
+@using HalalOrNot;
+@using SkiaSharp;
+@using ZXing; 
+@using ZXing.SkiaSharp; 
+@using RestSharp;
+@using Newtonsoft.Json.Linq;
+@using System.Drawing; 
+@using System.Net.Mime; 
+@using Newtonsoft.Json; 
+
+
 
 <PageTitle>Home</PageTitle>
 
 <h1>upload barcode here:</h1>
 
+
 <InputFile OnChange="LoadFiles" multiple></InputFile>
 
+@if (status.HasValue)
+{
+    if (status == HalalStatus.notHalal)
+    {
+        <p style="color: red; font-weight: bold;"> NOT HALAL</p>
+    }
+    else
+    {
+        <p style="color: green; font-weight: bold;"> HALAL</p>
+    }
+    
+}
 
 
 @code {
 
-    private void LoadFiles(InputFileChangeEventArgs e)
+    private HalalStatus? status; 
+    // need some way to interact with the barcode reader and send it to that. 
+    private async void LoadFiles(InputFileChangeEventArgs e)
     {
+
+        status = null;
+        await InvokeAsync(StateHasChanged); 
         
+       //barcode reader: 
+        var reader = new BarcodeReader();
+        
+        // GET SUPPLIED FILE FROM THE USER: 
+        var file = e.File;
+        await using var uploadStreamLimit = file.OpenReadStream(maxAllowedSize: 15 * 1024 * 1024);
+        using var memoryStream = new MemoryStream();
+        await uploadStreamLimit.CopyToAsync(memoryStream);
+        memoryStream.Position = 0; 
+
+        // decoding the barcode image using a bitmap: 
+        using var barcodeBitMap = SKBitmap.Decode(memoryStream);
+        
+        // detecting and decoding the barcode inside the bitmap:
+        var result = reader.Decode(barcodeBitMap);
+
+       
+
+        if (result != null)
+        {
+
+         
+            // just for console display purposes:
+            Console.WriteLine(result.BarcodeFormat.ToString());
+            var barcode = result.Text;
+            Console.WriteLine(barcode);
+            
+            
+            // API CALL TO OPENFOODFACTS: 
+            var client = new RestClient("https://world.openfoodfacts.net");
+            var request = new RestRequest($"https://world.openfoodfacts.net/api/v2/product/{barcode}?fields=product_name,ingredients_text_ja",
+                    Method.Get);
+
+            try
+            {
+                // if the database returns a success code then try this: 
+
+                var response = await client.GetAsync<openFoodResponse>(request);
+
+               
+                if (response?.status == 1)
+                {
+                    Product myProduct = response.product;
+                    Console.WriteLine($"name: {myProduct.productName}");
+                    Console.WriteLine($"ingredients: {myProduct.ingredientsText}");
+
+
+                    // modeling with this logic (although better to store in a dictionary): 
+
+                     
+                    if (myProduct.ingredientsText.Contains(
+                            "豚 豚肉 ポーク 豚脂 ラード ベーコン ハム ソーセージ 豚エキス 酒 清酒 料理酒 アルコール 酒精 洋酒 みりん 味醂 ワイン ビール リカー リキュール ラム酒 ブランディ ウィスキー ゼラチン コチニール カルミン酸 肉 肉エキス 牛肉 ビーフ 牛脂 鶏 鶏肉 チキン 鶏ガラ エキス コンソメ ブイヨン 油脂 動物性油脂 加工油脂 混合油脂 獣脂 乳化剤 ゲル化剤 ショートニング マーガリン ファットスプレッド 香料 醤油 味噌 醸造酢 酢 発酵調味料 アミノ酸 出汁 だし チーズ 生クリーム 植物由来 大豆由来"))
+                    {
+                        status = HalalStatus.notHalal;
+                        await InvokeAsync(StateHasChanged); 
+                    }
+                    else
+                    {
+                        status = HalalStatus.Halal;
+                        await InvokeAsync(StateHasChanged); 
+                    }
+                }
+            }
+            catch (Exception er)
+            {
+                Console.WriteLine("Request failed");
+            }
+
+           
+
+
+        }
+        else
+        {
+            Console.WriteLine("No barcode found or failed to read"); 
+        }
+
     }
 
+
+    enum HalalStatus
+    {
+        notHalal, 
+        Halal
+    }
+    
+      
+    // JSON MODELS:
+    public class openFoodResponse
+    {
+        [JsonPropertyName("status")]
+        public int status { get; set; }
+        
+        [JsonPropertyName("product")]
+        public Product product { get; set; }
+    }
+
+
+    public class Product
+    {
+        [JsonPropertyName("product_name")]
+        public string? productName { get; set; }
+        
+        [JsonPropertyName("ingredients_text_ja")]
+        public string? ingredientsText { get; set; }
+    }
     
 
+    
 }
