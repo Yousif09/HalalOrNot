@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HalalOrNot")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e6097baf78269386fe8374399187ccd5b78cb24a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43b1b4f9209015269fb96d1878be6cce0d9f4b12")]
 [assembly: System.Reflection.AssemblyProductAttribute("HalalOrNot")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HalalOrNot")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
