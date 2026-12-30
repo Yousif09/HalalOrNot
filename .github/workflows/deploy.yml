@@ -22,7 +22,7 @@ jobs:
           dotnet-version: '10.0.x'
 
       - name: Install wasm-tools workload
-        run: dotnet workload install wasm-tools
+        run: dotnet workload restore
 
       - name: Publish Blazor WASM
         run: dotnet publish -c Release -o release --nologo
