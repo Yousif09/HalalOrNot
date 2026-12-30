@@ -5,7 +5,7 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
   "mainAssemblyName": "HalalOrNot",
   "applicationEnvironment": "Development",
   "resources": {
-    "hash": "sha256-q2a4q3ns2L5da43IYAWxxJdpx/M1XH2TZ9NnEYbKJps=",
+    "hash": "sha256-98O2rcHh6ukls/lyQ/a9ZfH8eFjqLcZp3kJ23iSCXSg=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.vzj2a6aakt.js"
@@ -212,6 +212,36 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
         "virtualPath": "Microsoft.JSInterop.WebAssembly.wasm",
         "name": "Microsoft.JSInterop.WebAssembly.4mnezrwisk.wasm",
         "hash": "sha256-9MGmvPvfhxv9bWwO5MaF9nzkGOhoslRrpxqSCctJetM=",
+        "cache": "force-cache"
+      },
+      {
+        "virtualPath": "Newtonsoft.Json.wasm",
+        "name": "Newtonsoft.Json.jcjjiqe038.wasm",
+        "hash": "sha256-s8KVuknfxWl1cuDvQM/OnpBfnpM1rxzvzq21S1cF36U=",
+        "cache": "force-cache"
+      },
+      {
+        "virtualPath": "RestSharp.wasm",
+        "name": "RestSharp.zmh9gov65n.wasm",
+        "hash": "sha256-i6HJxCWrQuFsn0CpK2MRSYauIOwBkXWOntNjKiTJJlU=",
+        "cache": "force-cache"
+      },
+      {
+        "virtualPath": "SkiaSharp.wasm",
+        "name": "SkiaSharp.af0boijv0f.wasm",
+        "hash": "sha256-5mYCXjPSH9xsZ0OQ2kmALW9DKY1B6Z/EiG6G8oKxDdc=",
+        "cache": "force-cache"
+      },
+      {
+        "virtualPath": "zxing.wasm",
+        "name": "zxing.hfkt0fwhm0.wasm",
+        "hash": "sha256-rej+eTXC4W5rfRfJtgmOOtiRU7CFKA0O50IoNI34f/E=",
+        "cache": "force-cache"
+      },
+      {
+        "virtualPath": "ZXing.SkiaSharp.wasm",
+        "name": "ZXing.SkiaSharp.94h1mntcu1.wasm",
+        "hash": "sha256-6W7LVpDYhz9SHVcZyjcQT+UeUzWNDVN6YOuN7GMeJJs=",
         "cache": "force-cache"
       },
       {
@@ -1242,16 +1272,16 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "HalalOrNot.wasm",
-        "name": "HalalOrNot.3of5nsm7qd.wasm",
-        "hash": "sha256-bZqXQ56svpatoDQkw2v66GgzzT7yBFEJfzaHq7J8qyo=",
+        "name": "HalalOrNot.cdp4vt8fzc.wasm",
+        "hash": "sha256-cKxT3CpElqoGrGxIXNbXjbZGqY7eV3j7wmgdwCwNPz4=",
         "cache": "force-cache"
       }
     ],
     "pdb": [
       {
         "virtualPath": "HalalOrNot.pdb",
-        "name": "HalalOrNot.j6l9ck03rj.pdb",
-        "hash": "sha256-hRAvIbtMkq6C5ht99tI6z8X3Yy9NI5BgYpYxfPAfuLQ=",
+        "name": "HalalOrNot.cqka6ne9bi.pdb",
+        "hash": "sha256-jNbz/0SqkX2oKqEIUN9JliskUoCYqA/r5Odn8fZ6QvE=",
         "cache": "force-cache"
       }
     ],

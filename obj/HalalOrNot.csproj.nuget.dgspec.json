@@ -72,6 +72,26 @@
               "target": "Package",
               "version": "[10.0.11, )",
               "autoReferenced": true
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.4, )"
+            },
+            "RestSharp": {
+              "target": "Package",
+              "version": "[114.1.0, )"
+            },
+            "SkiaSharp": {
+              "target": "Package",
+              "version": "[4.159.0, )"
+            },
+            "ZXing.Net": {
+              "target": "Package",
+              "version": "[0.16.11, )"
+            },
+            "ZXing.Net.Bindings.SkiaSharp": {
+              "target": "Package",
+              "version": "[0.16.25, )"
             }
           },
           "imports": [
